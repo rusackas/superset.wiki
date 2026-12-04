@@ -76,3 +76,4 @@ Students in the UTSC 2026 course.
 - LucasP4321
 - eliu0412
 - erickweon
+- rusackas
